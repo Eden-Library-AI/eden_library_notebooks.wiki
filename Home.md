@@ -1,5 +1,5 @@
 # The Eden Library Wiki
 Welcome to the Eden Library wiki page!<br>
-This page is currently under construction and in a short while will contain guides on how to run our notebooks, ideas on how to extend them, and some troubleshooting/FAQs.<br>
-We are excited to assist you in exploring and utilizing our datasets, so don't hesitate to contact us if you need any help or want to discuss any ideas!<br>
+This page is currently under construction and in a short while will contain guides on how to run our notebooks, ideas on how to extend them, as well as some troubleshooting/FAQs.<br>
+We are excited to assist you in exploring and utilizing our datasets, so don't hesitate to contact us if you need any help or want to discuss any project ideas!<br>
 You can find us at our [Website](https://edenlibrary.ai/), [LinkedIn](https://www.linkedin.com/company/edenlib/) page, or you can just [drop us a line](mailto:info@edenlibrary.com).
