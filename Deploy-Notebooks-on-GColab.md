@@ -2,7 +2,7 @@
 In order to deploy the notebooks on the GColab platform follow the instructions below:
 
 #### Instructions
-1. On Google Colab click `File > Open` and on the GitHub section paste the Eden Library repository link. Choose the notebook of your interest and open it. This will open the notebook directly from GitHub. You could also directly upload the .ipynb notebook to GColab.
+1. On [Google Colab](https://colab.research.google.com/notebooks/intro.ipynb) click `File > Open` and on the GitHub section paste the [Eden Library repository](https://github.com/Eden-Library-AI/eden_library_notebooks) link. Choose the notebook of your interest and open it. This will open the notebook directly from GitHub. You could also directly upload the .ipynb notebook to GColab.
 
 2. Download the desired dataset from [Eden Library](https://edenlibrary.ai/datasets).
 
