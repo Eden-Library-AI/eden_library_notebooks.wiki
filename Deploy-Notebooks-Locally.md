@@ -1,4 +1,3 @@
-### Deploy Eden Notebooks Locally
 In order to deploy the notebook locally on your machine, please follow the instructions below:
 
 #### Instructions
