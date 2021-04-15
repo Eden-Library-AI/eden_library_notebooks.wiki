@@ -21,4 +21,4 @@ In order to deploy the notebooks on the GColab platform follow the instructions 
 
 5.  After the above `drive.mount()` command, click on the link that appears and connect to your Google Drive account. Copy and paste the displayed authorization code to the dialogue box in the GColab cell. Wait for the unzipping process to complete.
  
-6. You are now ready to run the rest of the notebook.
+6. You are now ready to run the notebook.
