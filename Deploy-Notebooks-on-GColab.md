@@ -8,7 +8,7 @@ In order to deploy the notebooks on the GColab platform follow the instructions 
 
 3. Upload the dataset to your Google Drive account.
 
-4. Add the following script to the top of the GColab notebook and run:
+4. Add the following script to the top of the GColab notebook in a code cell and run:
    ```
     from google.colab import drive
     drive.mount('/content/drive/')
