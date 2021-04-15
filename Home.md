@@ -50,15 +50,13 @@ In order to deploy the notebook locally on your machine follow the instructions 
 
 4. Run the following script on Google Colab
 
-   `from google.colab import drive`
-
-   `drive.mount('/content/drive/')`
-   
-   `!mkdir '/content/eden_data/'`
-
-   `!cp /content/drive/MyDrive/PATH_TO_THE_DATASET_YOU_WANT_TO_IMPORT`
-
-   `!unzip -q '/content/drive/MyDrive/PATH_TO_THE_DATASET_YOU_WANT_TO_IMPORT' -d '/content/eden_data/Tomato'`
+   ```
+    from google.colab import drive
+    drive.mount('/content/drive/')
+    !mkdir '/content/eden_data/'
+    !cp /content/drive/MyDrive/PATH_TO_THE_DATASET_YOU_WANT_TO_IMPORT
+    !unzip -q '/content/drive/MyDrive/PATH_TO_THE_DATASET_YOU_WANT_TO_IMPORT' -d '/content/eden_data/Tomato'
+    ```
 
  /content/eden_data/Tomato above is an example , name the last part of the  directory as is suitable for each dataset. Tomato for tomato dataset , Broccoli for brocolli dataset etc .. 
 
