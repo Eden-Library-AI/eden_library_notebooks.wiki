@@ -1,4 +1,3 @@
-### Deploy Eden Notebooks on Google Colaboratory
 In order to deploy the notebooks on the GColab platform, please follow the instructions below:
 
 #### Instructions
