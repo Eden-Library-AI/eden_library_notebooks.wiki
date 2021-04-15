@@ -1,25 +1,24 @@
-* ### Deploy Eden Notebooks on Google Colaboratory
- In order to deploy the notebooks on Google Colab platform follow the instructions below:
-#### **Instructions :** 
+### Deploy Eden Notebooks on Google Colaboratory
+In order to deploy the notebooks on the GColab platform follow the instructions below:
 
-1. On Google Colab click File > Open > and on the GitHub section paste the Eden Library repository link. Choose the notebook of your interest and open it. This will open the notebook directly from github. You could also directly upload the .ipynb notebook on the google colab.
+#### Instructions
+1. On Google Colab click File > Open > and on the GitHub section paste the Eden Library repository link. Choose the notebook of your interest and open it. This will open the notebook directly from GitHub. You could also directly upload the .ipynb notebook to GColab.
 
-2. Download the desired dataset from the [Eden Library](https://edenlibrary.ai/datasets).
+2. Download the desired dataset from [Eden Library](https://edenlibrary.ai/datasets).
 
 3. Upload the dataset to your Google Drive account.
 
-4. Run the following script on Google Colab
-
+4. Add the following script to the top of the GColab notebook and run:
    ```
     from google.colab import drive
     drive.mount('/content/drive/')
     !mkdir '/content/eden_data/'
-    !cp /content/drive/MyDrive/PATH_TO_THE_DATASET_YOU_WANT_TO_IMPORT
-    !unzip -q '/content/drive/MyDrive/PATH_TO_THE_DATASET_YOU_WANT_TO_IMPORT' -d '/content/eden_data/Tomato'
+    !cp /content/drive/MyDrive/PATH_TO_EDEN_DATASET_TO_IMPORT
+    !unzip -q '/content/drive/MyDrive/PATH_TO_EDEN_DATASET_TO_IMPORT' -d '/content/eden_data/DATASET_NAME'
     ```
+    _Set DATASET_NAME as the imported Eden dataset name._
+    _Please make sure that you provide the correct paths to the above commands._
 
- /content/eden_data/Tomato above is an example , name the last part of the  directory as is suitable for each dataset. Tomato for tomato dataset , Broccoli for brocolli dataset etc .. 
-
-5. Make sure that you provide the right paths to the above commands. By running the command drive.mount() a link will appear, click on it and connect to your google drive account. A window appears containing an authorization code. Copy and paste this code on the dialogue box that had appeared on google colab. Wait for the commands to finish unziping 
+5.  After the above `drive.mount()` command, click on the link that appears and connect to your Google Drive account. Copy and paste the displayed authorization code to the dialogue box in the GColab cell. Wait for the unzipping process to complete.
  
-6. You are ready, run the code in the notebook and enjoy yourself.
+6. You are now ready to run the rest of the notebook.
