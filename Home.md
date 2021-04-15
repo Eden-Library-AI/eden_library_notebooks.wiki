@@ -11,3 +11,11 @@ You can find us at our [Website](https://edenlibrary.ai/), [LinkedIn](https://ww
 * [On MyBinder.org](https://github.com/Eden-Library-AI/eden_library_notebooks/wiki/Deploy-Notebooks-on-MyBinder)
 
 If you face any issues deploying any of our notebooks, don't hesitate to open an issue on our [GitHub](https://github.com/Eden-Library-AI/eden_library_notebooks/issues); we will reply as soon as possible.
+
+## Terms of Service Provision
+Any Terms of Use applying to Eden's datasets and notebooks are outlined on [Eden Library's webpage](https://edenlibrary.ai/terms). Specifically, for Eden's notebooks available on GitHub or elsewhere online it is stated:
+>     12.1. The notebooks provided by the Service Provider on the Platform are in no way endorsed, maintained or advised to use by the Service Provider and are presented only as a hyperlink for use by customers.
+>     12.2. Any Intellectual Property contained in the Notebooks is the property of their stated owner.
+>     12.3. The security or personal data processing by the websites hosting the Notebooks is not guaranteed or provided by the Service Provider.
+
+@ 2020 Eden Library
