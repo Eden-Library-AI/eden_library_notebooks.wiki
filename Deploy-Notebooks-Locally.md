@@ -9,7 +9,7 @@ In order to deploy the notebook locally on your machine, please follow the instr
 
 3. Unzip the dataset files and delete the zip files.
 
-4. Create a folder named 'eden_data' and move the unzipped datasets into this folder.
+4. Create a folder named `eden_data` and move the unzipped datasets into this folder.
 
 5. The resulting directory structure should be something similar to:
     ```
@@ -20,9 +20,8 @@ In order to deploy the notebook locally on your machine, please follow the instr
            * Black nightsade-220519-Weed-zz-V1-...
     ```
 
-6. Install notebook dependencies by running:
-     `conda env create -f eden_transfer_learning.yml`
+6. Install notebook dependencies by running `conda env create -f eden_transfer_learning.yml`
 
-7. Open the notebook with your viewer of choice, we recommend Jupyter Notebook.
+7. Open the notebook with your viewer of choice, we recommend [Jupyter Notebook](https://jupyter.org/).
 
-8. You are now ready to run the notebook.
+8. You are now ready to run the notebook!
