@@ -6,6 +6,9 @@ We are excited to assist you in exploring and utilizing our datasets, so don't h
 You can find us at our [Website](https://edenlibrary.ai/), [LinkedIn](https://www.linkedin.com/company/edenlib/) page, or you can just [drop us a line](mailto:info@edenlibrary.com).
 
 ## Eden Notebook Deployment
+* [On local machine](https://github.com/Eden-Library-AI/eden_library_notebooks/wiki/Deploy-Eden-Notebooks-Locally)
+* [On Google Colaboratory](https://github.com/Eden-Library-AI/eden_library_notebooks/wiki/Deploy-Eden-Notebooks-on-Google-Colaboratory)
+
 ### Deploy locally
 In order to deploy the notebook locally on your machine, please follow the instructions below:
 #### Instructions:
