@@ -8,5 +8,6 @@ You can find us at our [Website](https://edenlibrary.ai/), [LinkedIn](https://ww
 ## Eden Notebook Deployment Guides
 * [On local machine](https://github.com/Eden-Library-AI/eden_library_notebooks/wiki/Deploy-Notebooks-Locally)
 * [On Google Colaboratory](https://github.com/Eden-Library-AI/eden_library_notebooks/wiki/Deploy-Notebooks-on-GColab)
+* [On MyBinder.org](https://github.com/Eden-Library-AI/eden_library_notebooks/wiki/Deploy-Notebooks-on-MyBinder)
 
 If you face any issues deploying any of our notebooks, don't hesitate to open an issue on our [GitHub](https://github.com/Eden-Library-AI/eden_library_notebooks/issues); we will reply as soon as possible.
