@@ -21,5 +21,3 @@ Any Terms of Use applying to Eden's datasets and notebooks are outlined on [Eden
 >     12.1. The notebooks provided by the Service Provider on the Platform are in no way endorsed, maintained or advised to use by the Service Provider and are presented only as a hyperlink for use by customers.
 >     12.2. Any Intellectual Property contained in the Notebooks is the property of their stated owner.
 >     12.3. The security or personal data processing by the websites hosting the Notebooks is not guaranteed or provided by the Service Provider.
-
-@ 2020 Eden Library
