@@ -22,6 +22,6 @@ In order to deploy the notebook locally on your machine, please follow the instr
 
 6. Install notebook dependencies by running `conda env create -f eden_transfer_learning.yml`
 
-7. Open the notebook with your viewer of choice, we recommend [Jupyter Notebook](https://jupyter.org/).
+7. Open the notebook with your viewer of choice, we recommend [JupyterLab](https://jupyter.org/).
 
 8. You are now ready to run the notebook!
