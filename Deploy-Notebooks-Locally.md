@@ -4,7 +4,7 @@ In order to deploy the notebook locally on your machine, please follow the instr
 1. [Clone the repository.](https://docs.github.com/en/github/getting-started-with-github/about-remote-repositories#cloning-with-https-urls)
 
 2. Download the datasets specified in each notebook from [Eden Library](https://edenlibrary.ai/datasets) to your local system.
-<br>e.g. `Black nightsade-220519-Weed-zz-V1-20210225102034.zip` & `Tomato-240519-Healthy-zz-V1-20210225103740.zip`
+<br>e.g. `Black nightsade-220519-Weed-zz-V1-20210225102034.zip` & `Broccoli-080919-Healthy-zz-V1-20210225102111.zip`
 
 3. Extract the zip files into a folder named `eden_data`. You may now delete the zip files from your system.
 
