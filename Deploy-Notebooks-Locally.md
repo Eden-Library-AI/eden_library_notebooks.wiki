@@ -17,7 +17,9 @@ In order to deploy the notebook locally on your machine, please follow the instr
             |-- weeds_identification-transfer_learning-1.ipynb
             `-- eden_data
                 |-- Black nightsade-220519-Weed-zz-V1-20210225102034
+                |   `-- <image and annotation files>
                 `-- Broccoli-080919-Healthy-zz-V1-20210225102111
+                    `-- <image and annotation files>
     ```
 
 5. Install notebook dependencies by running `conda env create -f eden_transfer_learning.yml`. 
