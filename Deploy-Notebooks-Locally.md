@@ -13,13 +13,15 @@ In order to deploy the notebook locally on your machine, please follow the instr
     Eden-Library-AI
     `-- eden_library_notebooks
         `-- image_classification
+            |-- eden_transfer_learning.yml
             |-- weeds_identification-transfer_learning-1.ipynb
             `-- eden_data
                 |-- Black nightsade-220519-Weed-zz-V1-20210225102034
                 `-- Broccoli-080919-Healthy-zz-V1-20210225102111
     ```
 
-5. Install notebook dependencies by running `conda env create -f eden_transfer_learning.yml`
+5. Install notebook dependencies by running `conda env create -f eden_transfer_learning.yml`. 
+<br>This requires that Anaconda is installed on the system, and should be run in the folder containing the YAML file.
 
 6. Open the notebook with your viewer of choice, we recommend [JupyterLab](https://jupyter.org/).
 
