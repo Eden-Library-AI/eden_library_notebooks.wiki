@@ -3,25 +3,24 @@ In order to deploy the notebook locally on your machine, please follow the instr
 #### Instructions
 1. [Clone the repository.](https://docs.github.com/en/github/getting-started-with-github/about-remote-repositories#cloning-with-https-urls)
 
-2. Download the necessary datasets from [Eden Library](https://edenlibrary.ai/datasets):
-    * `Black nightsade-22/MAY/2019-v1\`
-    * `Tomato-24/MAY/2019-v1\`
+2. Download the datasets specified in each notebook from [Eden Library](https://edenlibrary.ai/datasets) to your local system and unzip them.
+<br>e.g. `Black nightsade-220519-Weed-zz-V1-20210225102034.zip` & `Tomato-240519-Healthy-zz-V1-20210225103740.zip`
 
-3. Unzip the dataset files and delete the zip files.
+3. Create a folder named `eden_data` and move the unzipped datasets into this folder. You may delete the zip files.
 
-4. Create a folder named `eden_data` and move the unzipped datasets into this folder.
-
-5. The resulting directory structure should be something similar to:
+4. The resulting directory structure should be similar to:
     ```
-    * eden_library_notebooks/images_classification/
-       * weeds_identification-transfer_learning-1.ipynb
-       * eden_data/
-           * Tomato-240519-Healthy-zz-V1-...
-           * Black nightsade-220519-Weed-zz-V1-...
+    Eden-Library-AI
+    `-- eden_library_notebooks
+        `-- image_classification
+            |-- weeds_identification-transfer_learning-1.ipynb
+            `-- eden_data
+                |-- Black nightsade-220519-Weed-zz-V1-20210225102034
+                `-- Broccoli-080919-Healthy-zz-V1-20210225102111
     ```
 
-6. Install notebook dependencies by running `conda env create -f eden_transfer_learning.yml`
+5. Install notebook dependencies by running `conda env create -f eden_transfer_learning.yml`
 
-7. Open the notebook with your viewer of choice, we recommend [JupyterLab](https://jupyter.org/).
+6. Open the notebook with your viewer of choice, we recommend [JupyterLab](https://jupyter.org/).
 
-8. You are now ready to run the notebook!
+7. You are now ready to run the notebook!
