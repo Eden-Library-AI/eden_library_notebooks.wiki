@@ -9,6 +9,7 @@ In order to deploy the notebook locally on your machine, please follow the instr
 3. Extract the zip files into a folder named `eden_data`. You may now delete the zip files from your system.
 
 4. The resulting directory structure should be similar to:
+
     ```
 Eden-Library-AI
 |-- eden_library_notebooks
@@ -34,7 +35,6 @@ Eden-Library-AI
     |-- Broccoli-080919-Healthy-zz-V1-20210225102111
     |   `-- ...
     `-- ...
- 
     ```
 5. Install notebook dependencies by running `conda env create -f eden_transfer_learning.yml`. 
 <br>This requires that Anaconda is installed on the system, and should be run in the folder containing the YML file.
