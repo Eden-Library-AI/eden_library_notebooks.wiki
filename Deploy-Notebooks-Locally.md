@@ -14,29 +14,26 @@ In order to deploy the notebook locally on your machine, please follow the instr
 Eden-Library-AI
 |
 |-- eden_library_notebooks
-|   |-- auto_ml
-|   |   |--  autosklearn-environment.yml 
-|   |   |--  weeds_identification-AutoML-1.ipynb 
-|   |   `--  weeds_identification-AutoML-2.ipynb 
-|   |-- image_classification
-|   |   `-- ...
-|   |-- image_preprocessing
-|   |   `-- ...
-|   |-- object_detection
-|   |   `-- ...
-|   |-- .gitignore
-|   `-- README.md
-|
-`-- eden_library_datasets
-    |-- Black nightsade-220519-Weed-zz-V1-20210225102034
-    |   |-- DSC_0500.JPG
-    |   |-- DSC_0501.JPG
+    |
+    |-- eden_library_datasets
+    |   |-- Black nightsade-220519-Weed-zz-V1-20210225102034
+    |   |    |-- DSC_0500.JPG
+    |   |    |-- DSC_0501.JPG
+    |   `-- Tomato-240519-Healthy-zz-V1-20210225103740
+    |        |--SC_0187.JPG
+    |        `-- ...
+    |-- auto_ml
+    |   |--  autosklearn-environment.yml 
+    |   |--  weeds_identification-AutoML-1.ipynb 
+    |   `--  weeds_identification-AutoML-2.ipynb 
+    |-- image_classification
     |   `-- ...
-    |-- Broccoli-011120-Plasmodiophora brassicae (clubroot)-zz-V1-20210225102059
+    |-- image_preprocessing
     |   `-- ...
-    |-- Broccoli-080919-Healthy-zz-V1-20210225102111
+    |-- object_detection
     |   `-- ...
-    `-- ...
+    |-- .gitignore
+    `-- README.md
 ```
 5. Install notebook dependencies by running `conda env create -f eden_transfer_learning.yml`. 
 <br>This requires that Anaconda is installed on the system, and should be run in the folder containing the YML file.
