@@ -10,20 +10,34 @@ In order to deploy the notebook locally on your machine, please follow the instr
 
 4. The resulting directory structure should be similar to:
     ```
-    Eden-Library-AI
-    `-- eden_library_notebooks
-        `-- image_classification
-            |-- eden_transfer_learning.yml
-            |-- weeds_identification-transfer_learning-1.ipynb
-            `-- eden_data
-                |-- Black nightsade-220519-Weed-zz-V1-20210225102034
-                |   `-- <image and annotation files>
-                `-- Broccoli-080919-Healthy-zz-V1-20210225102111
-                    `-- <image and annotation files>
+Eden-Library-AI
+|-- eden_library_notebooks
+|   |-- auto_ml
+|   |   |--  autosklearn-environment.yml 
+|   |   |--  weeds_identification-AutoML-1.ipynb 
+|   |   `--  weeds_identification-AutoML-2.ipynb 
+|   |-- image_classification
+|   |   `-- ...
+|   |-- image_preprocessing
+|   |   `-- ...
+|   |-- object_detection
+|   |   `-- ...
+|   |-- .gitignore
+|   `-- README.md
+`-- eden_library_datasets
+    |-- Black nightsade-220519-Weed-zz-V1-20210225102034
+    |   |-- DSC_0500.JPG
+    |   |-- DSC_0501.JPG
+    |   `-- ...
+    |-- Broccoli-011120-Plasmodiophora brassicae (clubroot)-zz-V1-20210225102059
+    |   `-- ...
+    |-- Broccoli-080919-Healthy-zz-V1-20210225102111
+    |   `-- ...
+    `-- ...
+ 
     ```
-
 5. Install notebook dependencies by running `conda env create -f eden_transfer_learning.yml`. 
-<br>This requires that Anaconda is installed on the system, and should be run in the folder containing the YAML file.
+<br>This requires that Anaconda is installed on the system, and should be run in the folder containing the YML file.
 
 6. Open the notebook with your viewer of choice, we recommend [JupyterLab](https://jupyter.org/).
 
