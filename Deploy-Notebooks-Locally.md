@@ -39,7 +39,7 @@ Eden-Library-AI
 <br>This requires that Anaconda is installed on the system, and should be run in the folder containing the YML file. Different notebooks accross our repo require different dependencies.
 
 6. Open the notebook with your IDE of choice; we recommend [JupyterLab](https://jupyter.org/).
-<br>Before using JupyterLab, please run the following commands in the terminal, where XXX the name of the environment/YAML file:
+<br>Before using JupyterLab, please run the following commands in the terminal, where XXX the filename of the YAML file:
 
 ```
 conda activate XXX
