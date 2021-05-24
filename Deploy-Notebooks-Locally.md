@@ -38,6 +38,13 @@ Eden-Library-AI
 5. Install notebook dependencies by running `conda env create -f XXX.yml` in a terminal, where `XXX.yml` is the YAML file contained in the folder of the notebooks you want to deploy.
 <br>This requires that Anaconda is installed on the system, and should be run in the folder containing the YML file. Different notebooks accross our repo require different dependencies.
 
-6. Open the notebook with your viewer of choice, we recommend [JupyterLab](https://jupyter.org/).
+6. Open the notebook with your IDE of choice; we recommend [JupyterLab](https://jupyter.org/).
+<br>Before using JupyterLab, please run the following commands in the terminal, where XXX the name of the environment/YAML file:
 
+```
+conda activate XXX
+conda install -c anaconda ipykernel
+python -m ipykernel install --user --name XXX
+```
 7. You are now ready to run the notebook!
+<br>Make sure you select the kernel corresponding to the newly created environment in JupyterLab.
