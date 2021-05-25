@@ -9,4 +9,10 @@ sudo docker container ls -a
 sudo docker container stop XXX
 sudo docker system prune
 ```
-`sudo docker run --runtime=nvidia -it --rm -p 8888:8888 -p 6006:6006 tensorflow/tensorflow:2.4.1-gpu-jupyter`
+
+#### Run TensorFlow Container
+To run the TF container paste the following command in a terminal.
+```
+sudo docker run --runtime=nvidia -it --rm -p 8888:8888 -p 6006:6006 tensorflow/tensorflow:2.4.1-gpu-jupyter
+```
+The above container is run from the [official TensorFlow Docker image](https://hub.docker.com/r/tensorflow/tensorflow) pulled from [TensorFlow's Docker Hub](https://hub.docker.com/u/tensorflow).
