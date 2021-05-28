@@ -8,16 +8,19 @@ In order to deploy the notebooks on the GColab platform, please follow the instr
 
 3. Upload the zip files to a folder named `eden_library_datasets` in your Google Drive account. You may now delete the zip files from your system.
 
-4. Add the following piece of code to the top of the GColab notebook in a new cell, change the zip & dataset names to those specified in the notebook, and run:
+4. Add the following piece of code to the top of the GColab notebook in a new cell:
 ```
 from google.colab import drive
 drive.mount('/drive/')
 !mkdir '/eden_library_datasets/'
+```
+Run the cell and click on the URL that appears to connect to your Google Drive account. Copy and paste the displayed authorization code to the dialogue box in the GColab cell.
+
+5. In another new cell add the following line for each of the datasets specified in the Eden notebook, changing the zipfile & dataset names as needed:
+```
 !unzip -q '/drive/MyDrive/eden_library_datasets/Tomato-240519-Healthy-zz-V1-20210225103740.zip' -d '/eden_library_datasets/Tomato-240519-Healthy-zz-V1-20210225103740'
 ```
 
-5.  After the above `drive.mount()` command, click on the URL that appears and connect to your Google Drive account. Copy and paste the displayed authorization code to the dialogue box in the GColab cell. Wait for the unzipping process to complete.
- 
-6. You are now ready to run the notebook!
+6. After the unzipping process has completed, you are ready to run the notebook!
 
 **Attention:** As this notebook is loaded from GitHub, in order to save any changes you will need to make a copy of it in Google Drive.
