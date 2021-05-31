@@ -43,7 +43,7 @@ Eden-Library-AI
 
 ```
 conda activate XXX
-conda install -c anaconda ipykernel
+conda install -c anaconda ipykernel --yes
 python -m ipykernel install --user --name XXX
 ```
 7. You are now ready to run the notebook!
