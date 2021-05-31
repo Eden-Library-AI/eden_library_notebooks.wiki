@@ -1,6 +1,6 @@
 In order to deploy the notebook locally on your machine, please follow the instructions below:
 
-### Instructions
+## Instructions
 1. [Clone the repository.](https://docs.github.com/en/github/getting-started-with-github/about-remote-repositories#cloning-with-https-urls)
 
 2. Download the datasets specified in each notebook from [Eden Library](https://edenlibrary.ai/datasets) to your local system.
